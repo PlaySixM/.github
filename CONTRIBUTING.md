@@ -31,9 +31,8 @@ are welcome in the server and launcher repositories.
 5. Submit only work you wrote or have the right to share. Game files, extracted game assets,
    binary plugins and leaked material are never accepted.
 
-Several repositories do not have a licence yet (see each `LICENSE` file). Until one is published,
-maintainers treat pull requests there as proposals and may ask you to agree to the proposed
-licence before merging.
+What you send in is published under the licence of the repository you send it to (see its `LICENSE`
+file). Sign off your commits with `git commit -s`.
 
 ## Commit style
 
